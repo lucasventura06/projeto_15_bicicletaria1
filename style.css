@@ -1,0 +1,152 @@
+:root {
+  --verde-escuro: #1a5c48;
+  --verde-medio: #2a7a5e;
+  --verde-claro: #e6f0ec;
+  --laranja: #d9792b;
+  --fundo: #f5f6f1;
+  --texto: #14332a;
+  --texto-suave: #5f6f69;
+  --borda: #e2e6e0;
+  --vermelho-claro: #fbeae6;
+  --vermelho: #b5402a;
+
+  --bs-body-font-family: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bs-body-bg: var(--fundo);
+  --bs-body-color: var(--texto);
+  --bs-border-radius: 0.9rem;
+}
+
+body { background: var(--fundo); color: var(--texto); }
+
+html { scroll-padding-top: 5rem; }
+
+.navbar-pedal {
+  background: var(--fundo);
+  border-bottom: 1px solid var(--borda);
+}
+.navbar-pedal .nav-link { color: var(--texto); font-weight: 500; }
+.navbar-pedal .nav-link:hover { color: var(--verde-medio); }
+.logo-pedal {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.8rem;
+  background: var(--verde-escuro);
+  font-size: 1.4rem;
+}
+.pill-contador {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  font-weight: 600;
+}
+.ponto-laranja {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--laranja);
+}
+
+
+
+.apresentacao { padding: 3.5rem 0 2rem; }
+.apresentacao-rotulo {
+  color: var(--laranja);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+.apresentacao-titulo {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+.apresentacao-titulo span { color: var(--verde-medio); }
+.apresentacao-texto { color: var(--texto-suave); font-size: 1.1rem; max-width: 40rem; }
+
+
+
+.card-formulario {
+  background: #fff;
+  border: 1px solid var(--borda);
+  border-radius: 1.5rem;
+}
+.form-label { font-weight: 600; font-size: 0.9rem; }
+.form-control, .form-select {
+  padding: 0.75rem 1rem;
+  background-color: var(--fundo);
+  border: 1px solid var(--borda);
+  border-radius: 0.9rem;
+}
+.campo-busca { background-color: #fff; }
+
+
+
+.form-control:focus, .form-select:focus,
+.btn:focus-visible, .nav-link:focus-visible, .navbar-brand:focus-visible {
+  border-color: var(--verde-medio);
+  box-shadow: 0 0 0 0.25rem rgba(42, 122, 94, 0.3);
+  outline: none;
+}
+
+.btn { border-radius: 0.9rem; font-weight: 600; padding: 0.7rem 1rem; }
+.btn-pedal {
+  background: var(--verde-escuro);
+  border-color: var(--verde-escuro);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(26, 92, 72, 0.25);
+}
+.btn-pedal:hover { background: var(--verde-medio); border-color: var(--verde-medio); color: #fff; }
+.btn-outline-success { color: var(--verde-escuro); border-color: var(--verde-escuro); }
+.btn-outline-success:hover { background: var(--verde-escuro); border-color: var(--verde-escuro); }
+
+.selo-edicao { background: var(--laranja); color: #fff; font-weight: 600; }
+.card-formulario.modo-edicao { border-color: var(--laranja); box-shadow: 0 0 0 3px rgba(217, 121, 43, 0.2); }
+
+.card-produto {
+  border: 1px solid var(--borda);
+  border-radius: 1.5rem;
+  background: #fff;
+}
+.numero { color: var(--texto-suave); font-weight: 600; }
+.nome { font-weight: 600; letter-spacing: -0.01em; }
+.garantia {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+.categoria {
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.categoria-pecas { background: var(--verde-claro); color: var(--verde-escuro); }
+.categoria-acessorios { background: #fcefe1; color: #a9561a; }
+.categoria-seguranca { background: #e8eaf6; color: #3d4a8a; }
+
+.rotulo-preco {
+  display: block;
+  color: var(--texto-suave);
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.preco-final { font-size: 1.7rem; font-weight: 700; color: var(--verde-escuro); letter-spacing: -0.02em; }
+.preco-original { color: var(--texto-suave); text-decoration: line-through; font-size: 0.85rem; }
+.desconto { color: var(--laranja); font-weight: 700; font-size: 0.9rem; }
+
+.btn-editar { background: var(--verde-claro); color: var(--verde-escuro); border: 0; }
+.btn-editar:hover { background: #d3e5de; color: var(--verde-escuro); }
+.btn-excluir { background: var(--vermelho-claro); color: var(--vermelho); border: 0; }
+.btn-excluir:hover { background: #f6d8d1; color: var(--vermelho); }
